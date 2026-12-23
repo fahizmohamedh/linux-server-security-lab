@@ -1,0 +1,2 @@
+Security access control test
+Authorized group access verified
