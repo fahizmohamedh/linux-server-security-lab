@@ -1,7 +1,7 @@
 # SSH Security and Authentication Lab
 
 ## Objective
-Understand SSH and implement secure SSH key management.
+Understand SSH fundamentals, generate an Ed25519 SSH key pair, and apply secure key management practices in a Linux environment.
 
 ## Environment
 - OS: Ubuntu 26.04.1 LTS on WSL2
@@ -18,7 +18,6 @@ Understand SSH and implement secure SSH key management.
 - Algorithm: Ed25519
 - Private key: ~/.ssh/id_ed25519
 - Public key: ~/.ssh/id_ed25519.pub
-- Fingerprint: SHA256:EdItQxDAVm+VYLxcwIZ5yeJb5EU9Bf33WGDA/KF6AfU
 
 ## File Permissions
 - SSH directory: 700
@@ -29,7 +28,7 @@ Understand SSH and implement secure SSH key management.
 ## Security Measures
 - Private key kept confidential.
 - Private key protected by file permissions.
-- Public key used for server-side authentication.
+- Public key is intended for installation on remote servers for public-key authentication.
 - SSH configuration file protected.
 
 ## Testing
