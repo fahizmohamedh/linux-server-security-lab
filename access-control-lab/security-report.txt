@@ -1,2 +1,29 @@
-Security access control test
-Authorized group access verified
+# Linux Access Control Assessment
+
+## Test Objective
+Verify that Linux group-based file permissions allow authorized users and deny unauthorized users access to a protected resource.
+
+## Test Configuration
+- File: `access-control-lab/security-report.txt`
+- Owner: `fahiz`
+- Group: `securityops`
+- Permissions: `660` (`rw-rw----`)
+- Authorized test user: `labuser`
+- Unauthorized test user: `nobody`
+
+## Test Results
+
+### 1. Authorized Access
+The `labuser` account, a member of the `securityops` group, successfully read the protected file.
+
+**Result:** PASS — Access allowed.
+
+### 2. Unauthorized Access
+The `nobody` account, which is not a member of `securityops`, was denied access.
+
+**Result:** PASS — Access denied with `Permission denied`.
+
+## Conclusion
+The test verified that Linux group-based file permissions correctly restricted access to the protected resource. Authorized group members could read the file, while users outside the group were denied access.
+
+This demonstrates the practical application of Linux access control and the principle of least privilege.
